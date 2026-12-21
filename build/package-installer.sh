@@ -7,7 +7,7 @@
 # the vendor on the user's computer.
 set -euo pipefail
 
-INSTALLER_VERSION="1.0.0"
+INSTALLER_VERSION="1.0.1"
 PKG="avaya-cloud-installer"
 die() { echo "package-installer.sh: ERROR: $*" >&2; exit 1; }
 

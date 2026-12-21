@@ -57,7 +57,9 @@ exec 9>"$WORK/.lock"
 flock -n 9 || fail "another avaya-cloud-setup is already running"
 # Large temporary files: use the cache disk, /tmp may be a small tmpfs.
 export TMPDIR="$WORK/tmp"
-free_mb="$(df -Pm "$WORK" | awk 'NR==2 {print $4}')"
+# -k, not -m: the Rust coreutils in Ubuntu 25.10+ has no "df -m".
+free_mb="$(df -Pk "$WORK" | awk 'NR==2 {print int($4 / 1024)}')"
+[[ "$free_mb" =~ ^[0-9]+$ ]] || fail "could not read the free disk space of $WORK"
 [ "$free_mb" -ge "$NEED_MB" ] || fail "not enough disk space in $WORK: ${free_mb} MB free, ${NEED_MB} MB needed"
 
 if [ -n "$MSI" ]; then
