@@ -1,0 +1,8 @@
+{
+  "name": "@ringcentral/osx-scanner",
+  "version": "0.1.5-linuxshim",
+  "description": "Linux drop-in for @ringcentral/osx-scanner: inert (macOS ImageCaptureCore scanner bridge)",
+  "main": "index.js",
+  "license": "UNLICENSED",
+  "private": true
+}

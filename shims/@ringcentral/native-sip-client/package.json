@@ -1,0 +1,8 @@
+{
+  "name": "@ringcentral/native-sip-client",
+  "version": "2.0.11-linuxshim",
+  "description": "Linux shim: native SIP media process is not available; start() fails like a missing executable so the web app keeps its in-page WebRTC softphone.",
+  "main": "index.js",
+  "license": "UNLICENSED",
+  "private": true
+}

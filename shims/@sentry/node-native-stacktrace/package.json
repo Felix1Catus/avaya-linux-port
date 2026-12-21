@@ -1,0 +1,8 @@
+{
+  "name": "@sentry/node-native-stacktrace",
+  "version": "0.5.1-linuxshim",
+  "description": "Linux drop-in for @sentry/node-native-stacktrace: inert native thread stack capture",
+  "main": "index.js",
+  "license": "UNLICENSED",
+  "private": true
+}

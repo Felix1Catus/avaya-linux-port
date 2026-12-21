@@ -1,0 +1,8 @@
+{
+  "name": "@ringcentral/get-win-version",
+  "version": "1.0.7-linuxshim",
+  "description": "Linux get_version(): OS version JSON derived from /etc/os-release.",
+  "main": "index.js",
+  "license": "ISC",
+  "private": true
+}

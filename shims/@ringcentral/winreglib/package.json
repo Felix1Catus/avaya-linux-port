@@ -1,0 +1,8 @@
+{
+  "name": "@ringcentral/winreglib",
+  "version": "2.0.15-linuxshim",
+  "description": "Linux drop-in for @ringcentral/winreglib: an in-memory registry persisted to $XDG_CONFIG_HOME/avaya-cloud-linux/registry.json",
+  "main": "index.js",
+  "license": "UNLICENSED",
+  "private": true
+}

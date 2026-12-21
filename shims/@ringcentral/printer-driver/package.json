@@ -1,0 +1,8 @@
+{
+  "name": "@ringcentral/printer-driver",
+  "version": "0.1.33-linuxshim",
+  "description": "Linux drop-in for @ringcentral/printer-driver: the Windows fax printer driver cannot be installed on Linux",
+  "main": "index.js",
+  "license": "UNLICENSED",
+  "private": true
+}

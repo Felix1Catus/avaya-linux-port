@@ -1,0 +1,8 @@
+{
+  "name": "@ringcentral/aura-plugin",
+  "version": "1.2.19-linuxshim",
+  "description": "Linux shim: the Windows-only AuraPlugin helper is not available; start() fails with FAILED_TO_START like a missing executable.",
+  "main": "index.js",
+  "license": "UNLICENSED",
+  "private": true
+}

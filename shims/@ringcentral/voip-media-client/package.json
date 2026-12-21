@@ -1,0 +1,8 @@
+{
+  "name": "@ringcentral/voip-media-client",
+  "version": "26.4.2001-linuxshim",
+  "description": "Linux shim: the native VoIP media client process is not available; start() fails like a missing executable (ENOENT).",
+  "main": "index.js",
+  "license": "UNLICENSED",
+  "private": true
+}

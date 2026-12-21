@@ -1,0 +1,8 @@
+{
+  "name": "@ringcentral/node-printer",
+  "version": "2.0.3-linuxshim",
+  "description": "Linux drop-in for @ringcentral/node-printer: inert (main.js only uses it on macOS)",
+  "main": "index.js",
+  "license": "UNLICENSED",
+  "private": true
+}

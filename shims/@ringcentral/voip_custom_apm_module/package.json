@@ -1,0 +1,8 @@
+{
+  "name": "@ringcentral/voip_custom_apm_module",
+  "version": "0.0.0-linuxshim",
+  "description": "Linux shim: inert placeholder. The original folder holds only Windows DLLs (voip_custom_apm_c_api.dll) loaded natively by the custom Avaya Cloud Electron binary; no JavaScript loads it.",
+  "main": "index.js",
+  "license": "UNLICENSED",
+  "private": true
+}

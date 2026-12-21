@@ -1,0 +1,8 @@
+{
+  "name": "@ringcentral/vdi-detect",
+  "version": "1.0.6-linuxshim",
+  "description": "Linux stand-in for vdi-detect: reports no VDI session.",
+  "main": "index.js",
+  "license": "ISC",
+  "private": true
+}

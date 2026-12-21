@@ -1,0 +1,8 @@
+{
+  "name": "@ringcentral/rse-desktop",
+  "version": "26.4.21-linuxshim",
+  "description": "Linux drop-in for @ringcentral/rse-desktop: inert Rooms SDK (no room discovery on Linux)",
+  "main": "index.js",
+  "license": "UNLICENSED",
+  "private": true
+}

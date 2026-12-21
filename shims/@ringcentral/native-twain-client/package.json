@@ -1,0 +1,8 @@
+{
+  "name": "@ringcentral/native-twain-client",
+  "version": "0.1.0-linuxshim",
+  "description": "Linux shim: inert placeholder. The original ships only bin/RcAppTwain.exe, spawned by main.js ScannersServiceWin, which is selected only on win32.",
+  "main": "index.js",
+  "license": "UNLICENSED",
+  "private": true
+}

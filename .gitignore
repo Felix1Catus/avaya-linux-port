@@ -1,0 +1,9 @@
+# Avaya-owned extracted files and build output: never commit
+work/
+out/
+dist-pkg/
+*.deb
+*.rpm
+*.AppImage
+# Screenshots of the vendor UI stay local
+test/*.png

@@ -1,0 +1,8 @@
+{
+  "name": "@ringcentral/global-text-handler",
+  "version": "0.3.6-linuxshim",
+  "description": "Linux drop-in for @ringcentral/global-text-handler: reads the PRIMARY selection (wl-paste / xclip / xsel / Electron clipboard).",
+  "main": "index.js",
+  "license": "UNLICENSED",
+  "private": true
+}

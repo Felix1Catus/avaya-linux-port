@@ -1,0 +1,8 @@
+{
+  "name": "check-current-user-is-admin",
+  "version": "1.10.0-linuxshim",
+  "description": "Linux currentUserIsAdmin(): true when running as root.",
+  "main": "index.js",
+  "license": "MIT",
+  "private": true
+}

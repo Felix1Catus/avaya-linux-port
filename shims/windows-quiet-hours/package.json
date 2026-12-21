@@ -1,0 +1,8 @@
+{
+  "name": "windows-quiet-hours",
+  "version": "3.0.0-beta.1-linuxshim",
+  "description": "Linux drop-in for windows-quiet-hours: always reports false.",
+  "main": "index.js",
+  "license": "UNLICENSED",
+  "private": true
+}

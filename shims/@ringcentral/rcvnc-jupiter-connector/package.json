@@ -1,0 +1,8 @@
+{
+  "name": "@ringcentral/rcvnc-jupiter-connector",
+  "version": "0.30.3-linuxshim",
+  "description": "Linux shim: there is no native RingCentral Video client on Linux; the connector is inert and reports init as FAILED (LaunchHostFailed).",
+  "main": "index.js",
+  "license": "UNLICENSED",
+  "private": true
+}

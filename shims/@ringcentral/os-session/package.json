@@ -1,0 +1,8 @@
+{
+  "name": "@ringcentral/os-session",
+  "version": "1.0.22-linuxshim",
+  "description": "Linux session lock/unlock events (dbus-monitor ScreenSaver.ActiveChanged, loginctl LockedHint).",
+  "main": "index.js",
+  "license": "ISC",
+  "private": true
+}

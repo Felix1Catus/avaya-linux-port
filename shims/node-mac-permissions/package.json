@@ -1,0 +1,8 @@
+{
+  "name": "node-mac-permissions",
+  "version": "2.3.0-linuxshim",
+  "description": "Linux drop-in for node-mac-permissions: inert (calendar access denied).",
+  "main": "index.js",
+  "license": "UNLICENSED",
+  "private": true
+}

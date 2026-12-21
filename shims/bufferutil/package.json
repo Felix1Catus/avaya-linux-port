@@ -1,0 +1,8 @@
+{
+  "name": "bufferutil",
+  "version": "4.0.9-linuxshim",
+  "description": "Linux drop-in for bufferutil: pure-JS WebSocket frame mask/unmask",
+  "main": "index.js",
+  "license": "UNLICENSED",
+  "private": true
+}

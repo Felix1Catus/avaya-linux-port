@@ -1,0 +1,8 @@
+{
+  "name": "@ringcentral/global-text-handler-mac",
+  "version": "0.0.8-linuxshim",
+  "description": "Linux drop-in alias of @ringcentral/global-text-handler (same PRIMARY-selection implementation).",
+  "main": "index.js",
+  "license": "UNLICENSED",
+  "private": true
+}

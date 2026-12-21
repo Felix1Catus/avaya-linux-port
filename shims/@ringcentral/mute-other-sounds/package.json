@@ -1,0 +1,8 @@
+{
+  "name": "@ringcentral/mute-other-sounds",
+  "version": "26.3.20-linuxshim",
+  "description": "Linux drop-in for @ringcentral/mute-other-sounds: pauses other MPRIS media players during calls and resumes only those it paused.",
+  "main": "index.js",
+  "license": "UNLICENSED",
+  "private": true
+}

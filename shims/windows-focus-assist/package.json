@@ -1,0 +1,8 @@
+{
+  "name": "windows-focus-assist",
+  "version": "1.4.0-linuxshim",
+  "description": "Linux drop-in for windows-focus-assist: always reports NOT_SUPPORTED.",
+  "main": "index.js",
+  "license": "UNLICENSED",
+  "private": true
+}

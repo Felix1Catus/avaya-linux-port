@@ -1,0 +1,8 @@
+{
+  "name": "winreg",
+  "version": "1.2.4-linuxshim",
+  "description": "Linux drop-in for winreg: an always-empty registry view (no reg.exe on Linux)",
+  "main": "index.js",
+  "license": "UNLICENSED",
+  "private": true
+}

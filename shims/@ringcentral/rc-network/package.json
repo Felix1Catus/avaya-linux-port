@@ -1,0 +1,7 @@
+{
+  "name": "@ringcentral/rc-network",
+  "version": "1.4.0-linuxshim",
+  "description": "Linux implementation of rc-network NetworkHelper (os.networkInterfaces, /proc/net/route, nmcli/iw).",
+  "main": "index.js",
+  "private": true
+}

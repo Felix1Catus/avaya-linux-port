@@ -1,0 +1,8 @@
+{
+  "name": "@sentry/node-native",
+  "version": "10.62.0-linuxshim",
+  "description": "Linux drop-in for @sentry/node-native: inert event-loop-block (ANR) integration",
+  "main": "index.js",
+  "license": "UNLICENSED",
+  "private": true
+}
